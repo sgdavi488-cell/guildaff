@@ -1,4 +1,4 @@
-# GUILDAFF — Competitive Division
+# PREDATORS — Competitive Division
 
 Plataforma estática para gerenciamento de uma guilda competitiva de Free Fire.
 
